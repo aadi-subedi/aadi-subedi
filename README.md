@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Aaditya Subedi.
 
-<!--
-**aadi-subedi/aadi-subedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network & Security Technician in the Greater Toronto Area | Sheridan Software Development & Network Engineering grad (2026)
 
-Here are some ideas to get you started:
+**Currently:** studying for CCNA v2.0 and building a home lab.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- [ ] Cisco CCNA (target Jun 2027)
+- [ ] CompTIA Security+ (target Sep 2027)
+- [ ] Microsoft AZ-104 (target Dec 2027)
+
+## Featured projects
+- [Enterprise network (CCNA)](link) — HQ + 2 branches, VLANs, OSPF, HSRP, NAT, VPN
+- [Ansible network automation](link) — config push and nightly backups to Git
+- [Home lab](link) — Proxmox, pfSense, Wazuh, Active Directory
+
+## Tools
+Cisco IOS · Packet Tracer · Wireshark · Linux · Windows Server/AD · pfSense · Python · PowerShell · Ansible · Azure · Terraform · Git
+
+## Contact
+LinkedIn:  · Portfolio: · Email: aadityasubedi57@gmail.com
